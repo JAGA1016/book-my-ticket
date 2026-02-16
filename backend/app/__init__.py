@@ -1,0 +1,2 @@
+"""BookMyTicket FastAPI backend package."""
+
